@@ -1,0 +1,31 @@
+Design a mock family view dashboard for a family enrolled in health plan.
+The family consists of subscriber, spouse, minor and adult dependent.
+
+I need dashboards from subscriber pov and from family members pov.
+
+Subscriber:
+- Only the subscriber can opt-in to see family view. Other family members cannot see family view.
+- Subscriber have to opt-in to family view to see and manage family members.
+- When Subscriber opt-in to family view, subscriber can: 
+        - file and manage claims for himself and family members.
+        - manage and see:
+            - coverage, benefits
+            - HSA/HRA
+            - prescription, medication and drug refills
+            - payments and invoices 
+            - shipping address and payment method details
+- If subscriber opts-out he can only manage himself and minor.
+- If a family member opts out of family view subscriber cannot see or manage the above details.
+- If a family member has hippa restriction, then the subscriber cannot see or manage them.
+- Subscriber can add, remove family members from coverage/benefits.
+
+Family Member:
+- Can see its own details like profile, coverage, claims, prescription, medication and drug refills.
+- Additionally can add shipping address, payment method for self.
+- Family member cannot see subscriber, minor or other family member details.
+- Can opt-in or opt-out of family view. Which means they consent to or not to sharing access to subscriber only. 
+- Family member can apply hippa restriction. Which means subscriber or any other family member cannot see their details or manage them.
+
+In the mock please enable:
+1. If a family member has hippa restrictions then no one can see their details or manage them. This includes medication, claims details. 
+2. In family member view if a family member denied consent to family view. The subscriber cannot see details like medication or manage the family member.
